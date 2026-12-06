@@ -24,16 +24,16 @@ class QueryObjectDataSource implements IDataSource
 	/** @var QueryObject */
 	protected QueryObject $queryObject;
 
-	/** @var callable */
+	/** @var callable|null */
 	public $filterCallback;
 
-	/** @var callable */
+	/** @var callable|null */
 	public $filterOneCallback;
 
-	/** @var callable */
+	/** @var callable|null */
 	public $sortCallback;
 
-	/** @var callable */
+	/** @var callable|null */
 	public $limitCallback;
 
 	private array $data = [];
